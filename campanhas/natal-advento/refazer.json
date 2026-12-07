@@ -1,0 +1,16 @@
+[
+ {
+  "fotos": [
+   "campanhas/natal-advento/prod_BRI25743.jpg"
+  ],
+  "prompt": "Crie uma foto de produto de joalheria em clima de Natal: a joia da primeira imagem, IDÊNTICA (formato, QUANTIDADE EXATA de peças, pedras, acabamento dourado), os três pares de argolas organizados em três fileiras (par pequeno em cima, médio no meio, grande embaixo) sobre veludo verde-escuro, com uma fita dourada e luzinhas desfocadas. Luz quente e suave, profundidade de campo rasa, estética luxuosa e minimalista em tons vinho, verde-escuro e dourado. Somente esta joia, sem outras peças. Sem textos, sem logotipo, sem mãos. Fotorrealista, formato vertical 4:5. São exatamente TRÊS PARES (6 argolas lisas abertas no total), iguais à referência; nenhuma argola a mais.",
+  "saida": "campanhas/natal-advento/fotos/BRI25743_produto.png"
+ },
+ {
+  "fotos": [
+   "campanhas/novidades-274233/shopee/CEB7087-1_2.jpg"
+  ],
+  "prompt": "Crie uma foto de produto de joalheria em clima de Natal: a joia da primeira imagem, IDÊNTICA (formato, QUANTIDADE EXATA de peças, pedras, acabamento dourado), o colar e o par de brincos dentro de uma caixinha de presente aberta forrada de veludo vinho, vista de frente, com galhos de pinheiro e fita dourada ao redor. Luz quente e suave, profundidade de campo rasa, estética luxuosa e minimalista em tons vinho, verde-escuro e dourado. Somente esta joia, sem outras peças. Sem textos, sem logotipo, sem mãos. Fotorrealista, formato vertical 4:5. Os brincos são dois corações dourados com cristal, exatamente como na referência, um par só.",
+  "saida": "campanhas/natal-advento/fotos/CEB7087-1_produto.png"
+ }
+]
