@@ -1,0 +1,47 @@
+[
+ {
+  "fotos": [
+   "campanhas/novidades-274233/shopee/CEB7081-1_1.jpg",
+   "campanhas/novidades-274233/detalhes/CEB7081-1_trio.png"
+  ],
+  "prompt": "Mantenha EXATAMENTE a mesma modelo da primeira imagem (mesmo rosto, pele dourada, cabelo castanho ondulado com mechas mel). Crie uma NOVA foto editorial de Natal: pose diferente da original (rosto de frente, sorrindo de leve, segurando uma pequena caixa de presente vinho com laço dourado perto do colo); ela veste um vestido de veludo vinho com decote suave; fundo de sala aconchegante com árvore de Natal e luzinhas douradas bem desfocadas (bokeh), luz quente e elegante. A joia deve ser IDÊNTICA à da segunda imagem (formato, tamanho real, pedras, cor dourada folheada a ouro 18k), usada de forma natural, nítida e em destaque. Nenhuma outra joia. Sem textos, sem logotipo. Fotorrealista, formato vertical 4:5.",
+  "saida": "campanhas/natal-advento/fotos/CEB7081-1_modelo.png"
+ },
+ {
+  "fotos": [
+   "campanhas/novidades-274233/detalhes/CEB7081-1_trio.png"
+  ],
+  "prompt": "Crie uma foto de produto de joalheria em clima de Natal: a joia da primeira imagem, IDÊNTICA (formato, tamanho, pedras, acabamento dourado), o colar e os brincos acomodados dentro de uma caixinha de presente aberta forrada de veludo vinho, sobre uma mesa com galhos de pinheiro, fita de cetim dourada e uma bola de Natal dourada desfocada. Luz quente e suave, profundidade de campo rasa, estética luxuosa e minimalista em tons vinho, verde-escuro e dourado. Somente esta joia, sem outras peças. Sem textos, sem logotipo, sem mãos. Fotorrealista, formato vertical 4:5.",
+  "saida": "campanhas/natal-advento/fotos/CEB7081-1_produto.png"
+ },
+ {
+  "fotos": [
+   "campanhas/novidades-274233/shopee/COL10902-1_1.jpg",
+   "campanhas/novidades-274233/shopee/COL10902-1_2.jpg"
+  ],
+  "prompt": "Mantenha EXATAMENTE a mesma modelo da primeira imagem (mesmo rosto, pele dourada, cabelo castanho ondulado com mechas mel). Crie uma NOVA foto editorial de Natal: pose diferente da original (três quartos, olhando por cima do ombro para a câmera, cabelo solto para o lado mostrando o colo); ela veste uma blusa de cetim verde-esmeralda com decote em V; fundo de sala aconchegante com árvore de Natal e luzinhas douradas bem desfocadas (bokeh), luz quente e elegante. A joia deve ser IDÊNTICA à da segunda imagem (formato, tamanho real, pedras, cor dourada folheada a ouro 18k), usada de forma natural, nítida e em destaque. Nenhuma outra joia. Sem textos, sem logotipo. Fotorrealista, formato vertical 4:5.",
+  "saida": "campanhas/natal-advento/fotos/COL10902-1_modelo.png"
+ },
+ {
+  "fotos": [
+   "campanhas/novidades-274233/shopee/COL10902-1_2.jpg"
+  ],
+  "prompt": "Crie uma foto de produto de joalheria em clima de Natal: a joia da primeira imagem, IDÊNTICA (formato, tamanho, pedras, acabamento dourado), o colar estendido em curva sobre um tecido de veludo verde-escuro, ao lado de uma caixa de presente dourada e luzinhas de Natal desfocadas ao fundo. Luz quente e suave, profundidade de campo rasa, estética luxuosa e minimalista em tons vinho, verde-escuro e dourado. Somente esta joia, sem outras peças. Sem textos, sem logotipo, sem mãos. Fotorrealista, formato vertical 4:5.",
+  "saida": "campanhas/natal-advento/fotos/COL10902-1_produto.png"
+ },
+ {
+  "fotos": [
+   "campanhas/novidades-270323/shopee/BRI25743_1.jpg",
+   "campanhas/natal-advento/prod_BRI25743.jpg"
+  ],
+  "prompt": "Mantenha EXATAMENTE a mesma modelo da primeira imagem (mesmo rosto, pele dourada, cabelo castanho ondulado com mechas mel). Crie uma NOVA foto editorial de Natal: pose diferente da original (close lateral do rosto e da orelha, com o cabelo preso em coque baixo, a orelha em destaque usando os três pares nos furos da orelha exatamente como na primeira imagem); ela veste um suéter de tricô vinho de gola alta; fundo de sala aconchegante com árvore de Natal e luzinhas douradas bem desfocadas (bokeh), luz quente e elegante. A joia deve ser IDÊNTICA à da segunda imagem (formato, tamanho real, pedras, cor dourada folheada a ouro 18k), usada de forma natural, nítida e em destaque. Nenhuma outra joia. Sem textos, sem logotipo. Fotorrealista, formato vertical 4:5.",
+  "saida": "campanhas/natal-advento/fotos/BRI25743_modelo.png"
+ },
+ {
+  "fotos": [
+   "campanhas/natal-advento/prod_BRI25743.jpg"
+  ],
+  "prompt": "Crie uma foto de produto de joalheria em clima de Natal: a joia da primeira imagem, IDÊNTICA (formato, tamanho, pedras, acabamento dourado), os três pares de argolas (pequena, média e grande) dispostos lado a lado em uma bandeja espelhada dourada, com galhos de pinheiro e uma fita de veludo vinho. Luz quente e suave, profundidade de campo rasa, estética luxuosa e minimalista em tons vinho, verde-escuro e dourado. Somente esta joia, sem outras peças. Sem textos, sem logotipo, sem mãos. Fotorrealista, formato vertical 4:5.",
+  "saida": "campanhas/natal-advento/fotos/BRI25743_produto.png"
+ }
+]
