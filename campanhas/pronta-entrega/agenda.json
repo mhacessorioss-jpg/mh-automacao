@@ -27,7 +27,7 @@
     "codigo": "COL12362",
     "arquivo": "vip/COL12362.jpg",
     "horario": "2026-11-13 15:30",
-    "publicado": "VENDIDO"
+    "publicado": false
   },
   {
     "codigo": "BRI19935-2",

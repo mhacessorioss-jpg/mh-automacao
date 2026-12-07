@@ -45,7 +45,7 @@
     "codigo": "COL12362",
     "arquivo": "stories/08_COL12362.jpg",
     "horario": "2026-11-10 18:00",
-    "publicado": "VENDIDO"
+    "publicado": false
   },
   {
     "codigo": "RELOGIO",
