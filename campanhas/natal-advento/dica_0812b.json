@@ -1,0 +1,9 @@
+[
+ {
+  "fotos": [
+   "campanhas/novidades-274233/shopee/CEB7214-1_2.jpg"
+  ],
+  "prompt": "Crie uma foto de produto de joalheria em clima de Natal: a joia da primeira imagem, IDÊNTICA (formato, QUANTIDADE EXATA de peças, pedras, cores, acabamento dourado), em uma bandeja espelhada dourada com galhos de pinheiro, frutinhas vermelhas e fita de veludo vinho. Luz quente e suave, profundidade de campo rasa, estética luxuosa e minimalista em tons vinho, verde-escuro e dourado. Somente esta joia, sem outras peças. Sem textos, sem logotipo, sem mãos. Fotorrealista, formato vertical 4:5. É um conjunto: UM colar de corrente fina com EXATAMENTE 5 trevos (cinco), igual à foto pretos com borda dourada e UM PAR de brincos trevo preto (2 brincos). Os trevos são pretos (ônix), não mude a cor.",
+  "saida": "campanhas/natal-advento/fotos/dica/CEB7214-1.png"
+ }
+]
