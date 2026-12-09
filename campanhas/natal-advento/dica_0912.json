@@ -1,0 +1,17 @@
+[
+ {
+  "fotos": [
+   "campanhas/pronta-entrega/fotos/BRI14333-1.png"
+  ],
+  "prompt": "Crie uma foto de produto de joalheria em clima de Natal: a joia mostrada nas imagens de referência, IDÊNTICA (formato, QUANTIDADE EXATA de peças, pedras, cores, acabamento dourado, tamanho real e proporcional), em uma bandeja espelhada dourada com galhos de pinheiro, frutinhas vermelhas e fita de veludo vinho. Luz quente e suave, profundidade de campo rasa, estética luxuosa e minimalista em tons vinho, verde-escuro e dourado. Somente esta joia, sem outras peças, sem modelo, sem mãos, sem textos, sem logotipo. Fotorrealista, formato vertical 4:5. Brincos aparecem em UM PAR (2 unidades), a menos que seja um trio (3 pares); colares e pulseiras uma unidade; anéis uma unidade; conjuntos com todas as peças do conjunto.",
+  "saida": "campanhas/natal-advento/fotos/dica/BRI14333-1.png"
+ },
+ {
+  "fotos": [
+   "campanhas/novidades-270323/shopee/COL17145-1_1.jpg",
+   "campanhas/novidades-270323/shopee/COL17145-1_2.jpg"
+  ],
+  "prompt": "Crie uma foto de produto de joalheria em clima de Natal: a joia mostrada nas imagens de referência, IDÊNTICA (formato, QUANTIDADE EXATA de peças, pedras, cores, acabamento dourado, tamanho real e proporcional), em uma bandeja espelhada dourada com galhos de pinheiro, frutinhas vermelhas e fita de veludo vinho. Luz quente e suave, profundidade de campo rasa, estética luxuosa e minimalista em tons vinho, verde-escuro e dourado. Somente esta joia, sem outras peças, sem modelo, sem mãos, sem textos, sem logotipo. Fotorrealista, formato vertical 4:5. Brincos aparecem em UM PAR (2 unidades), a menos que seja um trio (3 pares); colares e pulseiras uma unidade; anéis uma unidade; conjuntos com todas as peças do conjunto.",
+  "saida": "campanhas/natal-advento/fotos/dica/COL17145-1.png"
+ }
+]
