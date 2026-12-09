@@ -15,7 +15,7 @@ const css=`@import url('file://${F}/cormorant-garamond/500.css');@import url('fi
 .row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:22px}
 .mat{font-size:22px;letter-spacing:3px;font-weight:300;text-transform:uppercase;line-height:1.6}
 .por{font-family:'Cormorant Garamond';font-size:120px;line-height:.85;font-feature-settings:'lnum';color:#fff}.por small{font-size:44px;vertical-align:58px;margin-right:6px;color:#d9b46a}`;
-(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350}});fs.mkdirSync(__dirname+'/artes2/dica',{recursive:true});
+(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome'});const p=await b.newPage({viewport:{width:1080,height:1350}});fs.mkdirSync(__dirname+'/artes2/dica',{recursive:true});
 const h=`<html><head><meta charset=utf-8><style>${css}</style></head><body><div class=bg></div><div class=top></div><div class=fade></div>
 <img class=logo src="file://${R}/marca/selo_branco.png"><div class=tag>DICA DE<br>PRESENTE</div>
 <div class=txt><div class=so>✦ PRONTA ENTREGA ✦</div><div class=nome>${nome}</div>
