@@ -1,20 +1,128 @@
 [
- ["07/12","CEB7081-1","Conjunto Colar e Brinco Gota Cristal",35.90,24.90],
- ["08/12","COL10902-1","Colar Ponto de Luz Formato Coração",29.90,19.90],
- ["09/12","BRI25743","Trio de Argolas P, M e G",31.90,21.90],
- ["10/12","PUL8551","Pulseira Coração Cristal Encapsulado",29.90,19.90],
- ["11/12","CEB7110-1","Conjunto Colar e Brinco Bola Lisa",32.90,21.90],
- ["12/12","AN5095","Anel Regulável Gota Cristal",35.90,22.90],
- ["13/12","COL17319","Colar Duplo Coração Liso e Cristal",41.90,27.90],
- ["14/12","BRI25798-1","Brinco Argola M",38.90,24.90],
- ["15/12","CEB7087-1","Conjunto Colar e Brinco Coração com Cristal",32.90,21.90],
- ["16/12","COL17380-1","Choker Aro Coração",41.90,27.90],
- ["17/12","BRI26631-1","Brinco Botton Trançado",26.90,17.90],
- ["18/12","CEB7116","Conjunto Colar e Brinco Coração Cristal",32.90,21.90],
- ["19/12","COL17306","Colar Duplo Coração e Ponto de Luz",41.90,27.90],
- ["20/12","PUL8579","Pulseira Coração com Bolinhas",29.90,19.90],
- ["21/12","CEB5988-5","Conjunto Colar e Brinco Gota Cristal",41.90,27.90],
- ["22/12","COL17517","Choker Corações",35.90,23.90],
- ["23/12","CEB7211","Conjunto Colar e Brinco Quadrado Cristal Duplo",44.90,29.90],
- ["24/12","AN5401","Anel Solitário Regulável Ponto de Luz",29.90,19.90]
+ [
+  "07/12",
+  "CEB7081-1",
+  "Conjunto Colar e Brinco Gota Cristal",
+  35.9,
+  24.9
+ ],
+ [
+  "08/12",
+  "COL10902-1",
+  "Colar Ponto de Luz Formato Coração",
+  29.9,
+  19.9
+ ],
+ [
+  "09/12",
+  "BRI25743",
+  "Trio de Argolas P, M e G",
+  31.9,
+  21.9
+ ],
+ [
+  "10/12",
+  "PUL8551",
+  "Pulseira Coração Cristal Encapsulado",
+  29.9,
+  19.9
+ ],
+ [
+  "11/12",
+  "CEB7110-1",
+  "Conjunto Colar e Brinco Bola Lisa",
+  32.9,
+  21.9
+ ],
+ [
+  "12/12",
+  "AN5574-3",
+  "Anel Design Corações",
+  20.9,
+  14.9
+ ],
+ [
+  "13/12",
+  "COL17319",
+  "Colar Duplo Coração Liso e Cristal",
+  41.9,
+  27.9
+ ],
+ [
+  "14/12",
+  "BRI25798-1",
+  "Brinco Argola M",
+  38.9,
+  24.9
+ ],
+ [
+  "15/12",
+  "CEB7087-1",
+  "Conjunto Colar e Brinco Coração com Cristal",
+  32.9,
+  21.9
+ ],
+ [
+  "16/12",
+  "COL17380-1",
+  "Choker Aro Coração",
+  41.9,
+  27.9
+ ],
+ [
+  "17/12",
+  "BRI20473-1",
+  "Trio de Brincos Gotas Lisas e Quadrados Cristal",
+  27.9,
+  18.9
+ ],
+ [
+  "18/12",
+  "CEB7116",
+  "Conjunto Colar e Brinco Coração Cristal",
+  32.9,
+  21.9
+ ],
+ [
+  "19/12",
+  "COL17306",
+  "Colar Duplo Coração e Ponto de Luz",
+  41.9,
+  27.9
+ ],
+ [
+  "20/12",
+  "PUL8579",
+  "Pulseira Coração com Bolinhas",
+  29.9,
+  19.9
+ ],
+ [
+  "21/12",
+  "CEB5988-5",
+  "Conjunto Colar e Brinco Gota Cristal",
+  41.9,
+  27.9
+ ],
+ [
+  "22/12",
+  "COL17517",
+  "Choker Corações",
+  35.9,
+  23.9
+ ],
+ [
+  "23/12",
+  "CEB7211",
+  "Conjunto Colar e Brinco Quadrado Cristal Duplo",
+  44.9,
+  29.9
+ ],
+ [
+  "24/12",
+  "AN5401",
+  "Anel Solitário Regulável Ponto de Luz",
+  29.9,
+  19.9
+ ]
 ]
