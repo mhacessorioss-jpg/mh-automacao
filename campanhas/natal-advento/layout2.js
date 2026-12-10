@@ -18,7 +18,7 @@ const css=`@import url('file://${F}/cormorant-garamond/500.css');@import url('fi
 .pr{text-align:right}.de{font-size:30px;font-weight:300;opacity:.85}
 .por{font-family:'Cormorant Garamond';font-size:140px;line-height:.85;font-variant-numeric:lining-nums;font-feature-settings:'lnum';color:#fff}.por small{font-size:48px;vertical-align:70px;margin-right:6px;color:#d9b46a}
 .mini{position:absolute;left:56px;bottom:56px;font-size:24px;letter-spacing:6px;color:#d9b46a;font-weight:500}`;
-(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350}});
+(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome'});const p=await b.newPage({viewport:{width:1080,height:1350}});
 const only=process.argv[2];fs.mkdirSync(__dirname+'/artes2',{recursive:true});
 for(const [dia,c,nome,de,por] of O){ if(only&&only!==c) continue;
  const m=__dirname+`/fotos/${c}_modelo.png`, pr=__dirname+`/fotos/${c}_produto.png`; if(!fs.existsSync(m)) continue;
